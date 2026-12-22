@@ -1,0 +1,101 @@
+customer_id,first_name,last_name,email,city,state,country,signup_date
+1,Kabir,Patil,kabir.patil1@example.com,Mumbai,Maharashtra,India,2024-07-17
+2,Ayaan,Verma,ayaan.verma2@example.com,Nashik,Maharashtra,India,2023-07-29
+3,Rohan,Iyer,rohan.iyer3@example.com,Bhopal,Madhya Pradesh,India,2023-06-28
+4,Riya,Joshi,riya.joshi4@example.com,Pune,Maharashtra,India,2023-03-03
+5,Aditya,Verma,aditya.verma5@example.com,Hyderabad,Telangana,India,2025-10-31
+6,Meera,Sharma,meera.sharma6@example.com,Bhopal,Madhya Pradesh,India,2024-02-12
+7,Neha,Reddy,neha.reddy7@example.com,Bhopal,Madhya Pradesh,India,2025-05-09
+8,Ayaan,Singh,ayaan.singh8@example.com,Kochi,Kerala,India,2024-07-23
+9,Aarav,Jadhav,aarav.jadhav9@example.com,Bengaluru,Karnataka,India,2025-05-15
+10,Ananya,Gupta,ananya.gupta10@example.com,Nashik,Maharashtra,India,2024-03-16
+11,Rahul,Kulkarni,rahul.kulkarni11@example.com,Nagpur,Maharashtra,India,2023-07-09
+12,Saanvi,Patil,saanvi.patil12@example.com,Jaipur,Rajasthan,India,2024-12-05
+13,Meera,Gupta,meera.gupta13@example.com,Pune,Maharashtra,India,2025-07-29
+14,Anika,Patil,anika.patil14@example.com,Ahmedabad,Gujarat,India,2023-06-11
+15,Anika,Gupta,anika.gupta15@example.com,Thiruvananthapuram,Kerala,India,2025-01-10
+16,Riya,Verma,riya.verma16@example.com,Nanded,Maharashtra,India,2023-04-04
+17,Rohan,Verma,rohan.verma17@example.com,Coimbatore,Tamil Nadu,India,2023-06-13
+18,Ayaan,More,ayaan.more18@example.com,Nagpur,Maharashtra,India,2025-02-17
+19,Krishna,Singh,krishna.singh19@example.com,Jaipur,Rajasthan,India,2023-11-30
+20,Diya,Kulkarni,diya.kulkarni20@example.com,Mysuru,Karnataka,India,2024-06-30
+21,Neha,Mishra,neha.mishra21@example.com,Nanded,Maharashtra,India,2023-12-17
+22,Anika,Iyer,anika.iyer22@example.com,Hyderabad,Telangana,India,2023-12-01
+23,Aarohi,Joshi,aarohi.joshi23@example.com,Chennai,Tamil Nadu,India,2024-03-25
+24,Rohan,Kulkarni,rohan.kulkarni24@example.com,Pune,Maharashtra,India,2024-04-14
+25,Vivaan,Jadhav,vivaan.jadhav25@example.com,Delhi,Delhi,India,2025-04-01
+26,Krishna,Patil,krishna.patil26@example.com,Mysuru,Karnataka,India,2024-10-06
+27,Reyansh,Reddy,reyansh.reddy27@example.com,Lucknow,Uttar Pradesh,India,2025-03-21
+28,Kabir,Singh,kabir.singh28@example.com,Nashik,Maharashtra,India,2024-06-26
+29,Arjun,Verma,arjun.verma29@example.com,Bhopal,Madhya Pradesh,India,2024-06-22
+30,Priya,Pawar,priya.pawar30@example.com,Surat,Gujarat,India,2025-03-28
+31,Diya,Verma,diya.verma31@example.com,Nashik,Maharashtra,India,2025-11-09
+32,Ira,Patil,ira.patil32@example.com,Pune,Maharashtra,India,2023-08-13
+33,Arjun,Reddy,arjun.reddy33@example.com,Bengaluru,Karnataka,India,2025-05-14
+34,Meera,Patil,meera.patil34@example.com,Ahmedabad,Gujarat,India,2025-02-20
+35,Meera,Singh,meera.singh35@example.com,Indore,Madhya Pradesh,India,2024-05-29
+36,Anika,More,anika.more36@example.com,Mumbai,Maharashtra,India,2023-08-23
+37,Rohan,Mishra,rohan.mishra37@example.com,Bhopal,Madhya Pradesh,India,2024-06-30
+38,Rahul,Reddy,rahul.reddy38@example.com,Delhi,Delhi,India,2023-08-17
+39,Ishaan,Joshi,ishaan.joshi39@example.com,Bengaluru,Karnataka,India,2025-07-18
+40,Aarav,Iyer,aarav.iyer40@example.com,Chennai,Tamil Nadu,India,2025-10-22
+41,Rahul,Deshmukh,rahul.deshmukh41@example.com,Indore,Madhya Pradesh,India,2023-08-06
+42,Kabir,Gupta,kabir.gupta42@example.com,Indore,Madhya Pradesh,India,2024-02-12
+43,Arjun,Kulkarni,arjun.kulkarni43@example.com,Bengaluru,Karnataka,India,2025-12-22
+44,Aarav,Pawar,aarav.pawar44@example.com,Delhi,Delhi,India,2025-09-27
+45,Aarav,Patil,aarav.patil45@example.com,Jaipur,Rajasthan,India,2024-09-21
+46,Ayaan,Sharma,ayaan.sharma46@example.com,Hyderabad,Telangana,India,2023-06-11
+47,Aditya,Iyer,aditya.iyer47@example.com,Lucknow,Uttar Pradesh,India,2023-05-22
+48,Rahul,Khan,rahul.khan48@example.com,Nashik,Maharashtra,India,2023-09-20
+49,Rohan,Singh,rohan.singh49@example.com,Bhopal,Madhya Pradesh,India,2023-12-05
+50,Krishna,Khan,krishna.khan50@example.com,Thiruvananthapuram,Kerala,India,2025-05-16
+51,Reyansh,Mishra,reyansh.mishra51@example.com,Bhopal,Madhya Pradesh,India,2024-02-16
+52,Neha,Gupta,neha.gupta52@example.com,Ahmedabad,Gujarat,India,2025-02-03
+53,Aarohi,Mishra,aarohi.mishra53@example.com,Indore,Madhya Pradesh,India,2025-07-13
+54,Vihaan,Verma,vihaan.verma54@example.com,Hyderabad,Telangana,India,2023-05-12
+55,Ananya,Sharma,ananya.sharma55@example.com,Kochi,Kerala,India,2024-04-16
+56,Riya,Verma,riya.verma56@example.com,Mumbai,Maharashtra,India,2023-05-26
+57,Neha,Reddy,neha.reddy57@example.com,Pune,Maharashtra,India,2024-04-13
+58,Aditya,Mishra,aditya.mishra58@example.com,Pune,Maharashtra,India,2024-11-07
+59,Aditya,Khan,aditya.khan59@example.com,Hyderabad,Telangana,India,2024-07-24
+60,Rohan,Singh,rohan.singh60@example.com,Mysuru,Karnataka,India,2023-09-28
+61,Priya,Mishra,priya.mishra61@example.com,Kochi,Kerala,India,2025-08-26
+62,Ayaan,Jadhav,ayaan.jadhav62@example.com,Lucknow,Uttar Pradesh,India,2025-04-13
+63,Reyansh,Patil,reyansh.patil63@example.com,Nagpur,Maharashtra,India,2025-06-01
+64,Diya,Joshi,diya.joshi64@example.com,Surat,Gujarat,India,2025-08-14
+65,Priya,Sharma,priya.sharma65@example.com,Nagpur,Maharashtra,India,2023-05-05
+66,Saanvi,Iyer,saanvi.iyer66@example.com,Delhi,Delhi,India,2023-08-12
+67,Ayaan,Verma,ayaan.verma67@example.com,Mysuru,Karnataka,India,2025-07-07
+68,Arjun,Joshi,arjun.joshi68@example.com,Bengaluru,Karnataka,India,2024-07-24
+69,Aarohi,Verma,aarohi.verma69@example.com,Nanded,Maharashtra,India,2025-06-26
+70,Anika,Patil,anika.patil70@example.com,Pune,Maharashtra,India,2023-01-31
+71,Aditya,Mishra,aditya.mishra71@example.com,Hyderabad,Telangana,India,2023-12-07
+72,Aadhya,Singh,aadhya.singh72@example.com,Lucknow,Uttar Pradesh,India,2024-03-13
+73,Saanvi,Mishra,saanvi.mishra73@example.com,Pune,Maharashtra,India,2023-12-04
+74,Saanvi,Sharma,saanvi.sharma74@example.com,Ahmedabad,Gujarat,India,2024-06-27
+75,Aarohi,Gupta,aarohi.gupta75@example.com,Surat,Gujarat,India,2025-09-23
+76,Arjun,Verma,arjun.verma76@example.com,Coimbatore,Tamil Nadu,India,2024-03-21
+77,Vivaan,Pawar,vivaan.pawar77@example.com,Bhopal,Madhya Pradesh,India,2023-05-05
+78,Priya,Kulkarni,priya.kulkarni78@example.com,Pune,Maharashtra,India,2023-04-13
+79,Riya,Singh,riya.singh79@example.com,Indore,Madhya Pradesh,India,2025-12-23
+80,Sai,Sharma,sai.sharma80@example.com,Indore,Madhya Pradesh,India,2023-06-14
+81,Sai,Patil,sai.patil81@example.com,Thiruvananthapuram,Kerala,India,2023-05-20
+82,Rohan,More,rohan.more82@example.com,Hyderabad,Telangana,India,2025-04-06
+83,Vihaan,Mishra,vihaan.mishra83@example.com,Kochi,Kerala,India,2024-05-19
+84,Riya,Pawar,riya.pawar84@example.com,Pune,Maharashtra,India,2023-06-17
+85,Aadhya,Reddy,aadhya.reddy85@example.com,Kochi,Kerala,India,2025-12-06
+86,Ananya,Mishra,ananya.mishra86@example.com,Chennai,Tamil Nadu,India,2024-02-23
+87,Rohan,Iyer,rohan.iyer87@example.com,Delhi,Delhi,India,2024-05-03
+88,Krishna,Joshi,krishna.joshi88@example.com,Nashik,Maharashtra,India,2024-09-06
+89,Aarohi,Kulkarni,aarohi.kulkarni89@example.com,Nanded,Maharashtra,India,2023-01-20
+90,Aarohi,Pawar,aarohi.pawar90@example.com,Kochi,Kerala,India,2023-07-24
+91,Aditya,Khan,aditya.khan91@example.com,Mysuru,Karnataka,India,2025-11-02
+92,Krishna,Deshmukh,krishna.deshmukh92@example.com,Jaipur,Rajasthan,India,2023-05-21
+93,Ayaan,Kulkarni,ayaan.kulkarni93@example.com,Coimbatore,Tamil Nadu,India,2023-11-20
+94,Aarohi,More,aarohi.more94@example.com,Bhopal,Madhya Pradesh,India,2024-09-11
+95,Meera,Jadhav,meera.jadhav95@example.com,Indore,Madhya Pradesh,India,2023-01-17
+96,Rohan,More,rohan.more96@example.com,Bhopal,Madhya Pradesh,India,2024-09-05
+97,Rohan,Patil,rohan.patil97@example.com,Nashik,Maharashtra,India,2024-06-25
+98,Vihaan,Mishra,vihaan.mishra98@example.com,Nagpur,Maharashtra,India,2023-11-15
+99,Krishna,Gupta,krishna.gupta99@example.com,Thiruvananthapuram,Kerala,India,2024-03-07
+100,Neha,Kulkarni,neha.kulkarni100@example.com,Mysuru,Karnataka,India,2024-06-24
