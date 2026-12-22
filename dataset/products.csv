@@ -1,0 +1,51 @@
+product_id,product_name,category,price,stock_quantity,created_at
+1,Wireless Mouse,Electronics,599,139,2024-05-15
+2,Bluetooth Speaker,Electronics,1499,74,2025-05-16
+3,USB-C Hub,Electronics,1899,23,2023-04-05
+4,Power Bank,Electronics,1299,172,2024-03-09
+5,Smart Watch,Electronics,3499,222,2023-10-11
+6,Earbuds,Electronics,2199,21,2023-01-04
+7,Keyboard,Electronics,999,95,2025-02-28
+8,Webcam,Electronics,1799,43,2024-10-14
+9,Laptop Stand,Electronics,899,77,2023-06-15
+10,Phone Charger,Electronics,499,199,2024-03-28
+11,Cotton T-Shirt,Fashion,499,151,2024-12-23
+12,Jeans,Fashion,1299,119,2024-07-28
+13,Sneakers,Fashion,2499,12,2023-04-25
+14,Backpack,Fashion,1599,29,2024-12-08
+15,Hoodie,Fashion,1199,241,2023-06-02
+16,Formal Shirt,Fashion,999,149,2023-02-06
+17,Kurta,Fashion,899,223,2024-01-14
+18,Sports Shoes,Fashion,1999,159,2024-07-19
+19,Wallet,Fashion,699,47,2024-03-16
+20,Sunglasses,Fashion,1099,42,2023-02-12
+21,Water Bottle,Home & Kitchen,399,88,2024-01-09
+22,Mixer Grinder,Home & Kitchen,2799,240,2025-03-26
+23,Bedsheet Set,Home & Kitchen,1499,230,2023-02-10
+24,LED Lamp,Home & Kitchen,799,240,2024-01-02
+25,Cookware Set,Home & Kitchen,3299,63,2024-11-29
+26,Storage Organizer,Home & Kitchen,649,73,2024-11-13
+27,Air Fryer,Home & Kitchen,5499,36,2023-12-29
+28,Cushion Set,Home & Kitchen,899,209,2024-07-27
+29,Dinner Set,Home & Kitchen,1899,236,2025-06-14
+30,Electric Kettle,Home & Kitchen,1199,114,2024-09-27
+31,Data Analytics Handbook,Books,699,201,2023-06-08
+32,SQL for Beginners,Books,499,246,2023-08-31
+33,Python Programming,Books,799,231,2023-06-16
+34,Business Strategy,Books,599,214,2025-04-10
+35,The Psychology of Money,Books,399,55,2024-02-27
+36,Fiction Bestseller,Books,349,16,2023-07-03
+37,Productivity Planner,Books,299,198,2023-12-07
+38,Machine Learning Basics,Books,899,210,2024-02-26
+39,Marketing Essentials,Books,649,215,2024-11-16
+40,Personal Finance Guide,Books,449,231,2025-01-22
+41,Face Moisturizer,Beauty,499,217,2023-09-12
+42,Sunscreen SPF 50,Beauty,599,78,2023-06-13
+43,Shampoo,Beauty,349,211,2024-12-19
+44,Skin Care Kit,Beauty,1299,37,2024-01-27
+45,Perfume,Beauty,1799,233,2023-02-09
+46,Face Wash,Beauty,299,229,2024-04-26
+47,Hair Serum,Beauty,449,66,2023-07-24
+48,Body Lotion,Beauty,399,219,2024-04-16
+49,Lip Balm Set,Beauty,249,99,2023-11-09
+50,Makeup Brush Set,Beauty,799,220,2025-03-25
